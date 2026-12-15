@@ -91,10 +91,10 @@
 
 <h3 style="text-align: center;">✨ I'm proud of</h3>
 <p style="display: flex; justify-content: center; gap: 0 2vw;">
-  <a href="https://modrinth.com/mod/simpleores-fabric"><img src="https://cdn.modrinth.com/data/Boe3chj8/2b314411083a250cb94632ae258dbcae6b2613cb_96.webp" alt="SimpleOres Refabricated" width="96" height="96" style="border-radius: 15px;" /></a>
-  <a href="https://modrinth.com/plugin/better-mending-spigot"><img src="https://cdn.modrinth.com/data/vdNwyPFz/24a4f69abe6bef92c0f9ffdb6279efc583b38df0_96.webp" alt="Better Mending" width="96" height="96" style="border-radius: 15px;" /></a>
-  <a href="https://modrinth.com/plugin/villagers-with-names"><img src="https://cdn.modrinth.com/data/SbGHNzYA/8a0210db18cbc4a44eb833a23f9656305678ddab_96.webp" alt="Villagers With Names" width="96" height="96" style="border-radius: 15px;" /></a>
-  <a href="https://modrinth.com/plugin/sotl"><img src="https://cdn.modrinth.com/data/thlsEInX/f16d2c7cdfc4068063ab9b2e3658a8eb748ad527_96.webp" alt="Stand On The Letter" width="96" height="96" style="border-radius: 15px;" /></a>
+  <a href="https://modrinth.com/mod/simpleores-fabric"><img src="https://cdn.modrinth.com/data/Boe3chj8/2b314411083a250cb94632ae258dbcae6b2613cb_96.webp" alt="SimpleOres Refabricated" width="96" height="96" style="border-radius: 15px; padding-right: 10px;" /></a>
+  <a href="https://modrinth.com/plugin/better-mending-spigot"><img src="https://cdn.modrinth.com/data/vdNwyPFz/24a4f69abe6bef92c0f9ffdb6279efc583b38df0_96.webp" alt="Better Mending" width="96" height="96" style="border-radius: 15px; padding-right: 10px;" /></a>
+  <a href="https://modrinth.com/plugin/villagers-with-names"><img src="https://cdn.modrinth.com/data/SbGHNzYA/8a0210db18cbc4a44eb833a23f9656305678ddab_96.webp" alt="Villagers With Names" width="96" height="96" style="border-radius: 15px; padding-right: 10px;" /></a>
+  <a href="https://modrinth.com/plugin/sotl"><img src="https://cdn.modrinth.com/data/thlsEInX/f16d2c7cdfc4068063ab9b2e3658a8eb748ad527_96.webp" alt="Stand On The Letter" width="96" height="96" style="border-radius: 15px; padding-right: 10px;" /></a>
 </p>
 
 ---
